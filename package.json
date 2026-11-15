@@ -1,0 +1,41 @@
+{
+  "name": "dsh-events",
+  "version": "0.1.0",
+  "description": "宿主无关的事件注册表与投递队列：durable 落 sqlite 可 ack/重放，volatile 只走进程内广播",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./plugin": "./lib/plugin.js"
+  },
+  "files": [
+    "lib/**/*",
+    "scripts/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT",
+  "keywords": [
+    "events",
+    "event-bus",
+    "publish-subscribe",
+    "sqlite",
+    "queue",
+    "esm"
+  ],
+  "author": "bigfatfish2026 <bigfatfish2026@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigfatfish2026/dsh-events.git"
+  },
+  "homepage": "https://github.com/bigfatfish2026/dsh-events#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatfish2026/dsh-events/issues"
+  }
+}

@@ -1,0 +1,22 @@
+node_modules/
+*.log
+.DS_Store
+
+# 事件库与 sqlite 附带文件：绝不入库
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# 运行期状态与输出
+state/
+logs/
+coverage/
+
+# 环境变量
+.env
+.env.*
