@@ -15,7 +15,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/"
+    "test": "sh -c 'b=$(mktemp -d /tmp/dsh-events-test-XXXXXX) || exit 1; trap \"rm -rf \\\"$b\\\"\" EXIT INT TERM; TMPDIR=\"$b\" node --test test/; exit $?'"
   },
   "engines": {
     "node": ">=22.5"
